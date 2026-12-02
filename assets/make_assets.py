@@ -92,8 +92,7 @@ def hero(theme):
     _, g = keycap(ax, 24, ANSWER, t, accent=True, delay=1700, size=17)
     parts.append(g)
     answer_pt = (cx, 58)
-    parts.append(f'<text class="mono fade" x="{ax + aw + 12:.0f}" y="44" font-size="16" fill="{t["muted"]}" {d(1800)}>'
-                 f'Qwen3.5-0.8B · p = {P_ANSWER}</text>')
+
 
     # background graph across the full width: evenly spaced layers, local edges only
     layers, top, bottom = 7, 96, 356
@@ -147,7 +146,7 @@ def hero(theme):
         f'<text class="mono fade" x="0" y="410" font-size="17" fill="{t["muted"]}" {d(640)}>Pune, India</text>',
     ]
     return svg(W, H, "".join(parts), t, "Madhav Bhanushali. I build tools that show how language models compute an answer. "
-               "Illustration: the prompt 'The author of Romeo and Juliet is William' traced to the answer Shakespeare (Qwen3.5-0.8B, p = 0.986).")
+               "Illustration: the prompt 'The author of Romeo and Juliet is William' traced to the answer Shakespeare.")
 
 
 def statetrace_card(theme):

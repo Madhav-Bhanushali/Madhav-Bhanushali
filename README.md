@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Madhav Bhanushali. I build tools that show how language models compute an answer. The prompt 'The author of Romeo and Juliet is William' traced through the model to the answer Shakespeare (Qwen3.5-0.8B, p = 0.986).">
+  <img src="assets/hero-light.svg" width="100%" alt="Madhav Bhanushali. I build tools that show how language models compute an answer. The prompt 'The author of Romeo and Juliet is William' traced through the model to the answer Shakespeare.">
 </picture>
 
 Open to interpretability and quant research roles · [Email](mailto:bhanushalimadhav02@gmail.com) · [Paper](https://doi.org/10.5281/zenodo.24715992) · [Hugging Face](https://huggingface.co/Fealtyy)
